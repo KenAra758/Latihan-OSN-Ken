@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-11-28T04:03:59.813Z",
+  "updatedAt": "2026-11-29T03:08:39.150Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "AtCoder",
-      "name": "AtCoder Beginner Contest 486",
-      "start": 1795867200,
-      "duration": 6000,
-      "url": "https://atcoder.jp/contests/abc486",
-      "register": null,
-      "tier": "cocok"
-    },
     {
       "platform": "TLX TOKI",
       "name": "The 2026 ICPC Asia Jakarta Regional Contest Mirror (Rated)",
