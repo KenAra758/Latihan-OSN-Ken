@@ -890,5 +890,137 @@
         "url": "https://tlx.toki.id/problems/osnp-2024/B"
       }
     ]
+  },
+  {
+    "week": 8,
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "deadline": 1796576400,
+    "level": {
+      "min": 800,
+      "max": 1400
+    },
+    "generatedAt": "2026-11-29T23:01:10.354Z",
+    "problems": [
+      {
+        "label": "A",
+        "contestId": 1882,
+        "index": "A",
+        "name": "Increasing Sequence",
+        "rating": 800,
+        "tags": [
+          "greedy"
+        ]
+      },
+      {
+        "label": "B",
+        "contestId": 1732,
+        "index": "B",
+        "name": "Ugu",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "dp",
+          "greedy",
+          "implementation"
+        ]
+      },
+      {
+        "label": "C",
+        "contestId": 1395,
+        "index": "A",
+        "name": "Boboniu Likes to Color Balls",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "math"
+        ],
+        "repeatFrom": 2,
+        "repeatCount": 2
+      },
+      {
+        "label": "D",
+        "contestId": 1602,
+        "index": "B",
+        "name": "Divine Array",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "implementation"
+        ]
+      },
+      {
+        "label": "E",
+        "contestId": 1594,
+        "index": "B",
+        "name": "Special Numbers",
+        "rating": 1100,
+        "tags": [
+          "bitmasks",
+          "math"
+        ]
+      },
+      {
+        "label": "F",
+        "contestId": 1221,
+        "index": "C",
+        "name": "Perfect Team",
+        "rating": 1200,
+        "tags": [
+          "binary search",
+          "math"
+        ]
+      },
+      {
+        "label": "G",
+        "contestId": 1676,
+        "index": "G",
+        "name": "White-Black Balanced Subtrees",
+        "rating": 1300,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "graphs",
+          "trees"
+        ],
+        "repeatFrom": 1,
+        "repeatCount": 2
+      },
+      {
+        "label": "H",
+        "contestId": 1750,
+        "index": "C",
+        "name": "Complementary XOR",
+        "rating": 1400,
+        "tags": [
+          "constructive algorithms",
+          "implementation"
+        ],
+        "repeatFrom": 3,
+        "repeatCount": 1
+      }
+    ],
+    "bonus": [
+      {
+        "label": "Bonus 1",
+        "problemJid": "JIDPROGK6IbpgQC0BEiy9jtHA9M",
+        "set": "OSN-P Informatika 2022 - Bagian B",
+        "setSlug": "osnp-2022",
+        "alias": "B1",
+        "name": "Lampu Hias",
+        "url": "https://tlx.toki.id/problems/osnp-2022/B1",
+        "repeatFrom": 3,
+        "repeatCount": 1
+      },
+      {
+        "label": "Bonus 2",
+        "problemJid": "JIDPROGtooOPBIfpbKaePdFg9as",
+        "set": "OSN-P Informatika 2023 - Bagian B",
+        "setSlug": "osnp-2023",
+        "alias": "B2",
+        "name": "Masa Pertumbuhan",
+        "url": "https://tlx.toki.id/problems/osnp-2023/B2"
+      }
+    ]
   }
 ]

@@ -2,7 +2,16 @@
   "tlx": {
     "username": "MarioKen",
     "totalSubmissions": 421,
-    "problems": {},
+    "problems": {
+      "JIDPROGtooOPBIfpbKaePdFg9as": {
+        "best": 30,
+        "attempts": 2,
+        "solvedAt": null,
+        "lastAt": 1775987590,
+        "lastVerdict": "WA",
+        "lastScore": 30
+      }
+    },
     "courses": [
       {
         "slug": "basic-cpp",
@@ -325,7 +334,7 @@
     "contests": 3,
     "acCount": 90
   },
-  "updatedAt": "2026-11-23T20:13:31.333Z",
+  "updatedAt": "2026-11-29T23:01:37.792Z",
   "contestHistory": [
     {
       "platform": "AtCoder",
