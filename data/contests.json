@@ -1,24 +1,15 @@
 {
-  "updatedAt": "2026-12-01T11:02:49.352Z",
+  "updatedAt": "2026-12-02T17:41:56.931Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "AtCoder",
-      "name": "AtCoder Weekday Contest 0212 Beta",
-      "start": 1796122800,
-      "duration": 3600,
-      "url": "https://atcoder.jp/contests/awc0212",
-      "register": null,
-      "tier": "lanjut"
-    },
     {
       "platform": "Codeforces",
       "id": "2286",
       "name": "Kotlin Heroes: Practice 15",
       "start": 1796135400,
       "duration": 604800,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2286",
+      "url": "https://codeforces.com/contest/2286",
+      "register": null,
       "tier": "lanjut"
     },
     {
@@ -99,12 +90,30 @@
     },
     {
       "platform": "AtCoder",
+      "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+      "start": 1798286400,
+      "duration": 6000,
+      "url": "https://atcoder.jp/contests/abc490",
+      "register": null,
+      "tier": "cocok"
+    },
+    {
+      "platform": "AtCoder",
       "name": "AtCoder Grand Contest 081",
       "start": 1798372800,
       "duration": 10800,
       "url": "https://atcoder.jp/contests/agc081",
       "register": null,
       "tier": "lanjut"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "AtCoder Beginner Contest 491",
+      "start": 1798891200,
+      "duration": 6000,
+      "url": "https://atcoder.jp/contests/abc491",
+      "register": null,
+      "tier": "cocok"
     }
   ]
 }
