@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:41:56.931Z",
+  "updatedAt": "2026-12-03T21:40:47.334Z",
   "failed": [],
   "contests": [
     {
@@ -30,6 +30,15 @@
       "url": "https://codeforces.com/contests",
       "register": "https://codeforces.com/contestRegistration/2294",
       "tier": "tantangan"
+    },
+    {
+      "platform": "TLX TOKI",
+      "name": "Arkavidia 11.0 Qualification Round Mirror (Unrated)",
+      "start": 1796540700,
+      "duration": 7200,
+      "url": "https://tlx.toki.id/contests/arkavidia-11-cp-penyisihan-mirror",
+      "register": null,
+      "tier": "cocok"
     },
     {
       "platform": "Codeforces",
@@ -114,6 +123,15 @@
       "url": "https://atcoder.jp/contests/abc491",
       "register": null,
       "tier": "cocok"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "AtCoder Grand Contest 082",
+      "start": 1800187200,
+      "duration": 10800,
+      "url": "https://atcoder.jp/contests/agc082",
+      "register": null,
+      "tier": "lanjut"
     }
   ]
 }
