@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:40:47.334Z",
+  "updatedAt": "2026-12-04T11:09:42.490Z",
   "failed": [],
   "contests": [
     {
@@ -9,6 +9,15 @@
       "start": 1796135400,
       "duration": 604800,
       "url": "https://codeforces.com/contest/2286",
+      "register": null,
+      "tier": "lanjut"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "AtCoder Weekday Contest 0215 Beta",
+      "start": 1796382000,
+      "duration": 3600,
+      "url": "https://atcoder.jp/contests/awc0215",
       "register": null,
       "tier": "lanjut"
     },
