@@ -1022,5 +1022,137 @@
         "url": "https://tlx.toki.id/problems/osnp-2023/B2"
       }
     ]
+  },
+  {
+    "week": 9,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "deadline": 1797181200,
+    "level": {
+      "min": 800,
+      "max": 1400
+    },
+    "generatedAt": "2026-12-06T23:07:20.450Z",
+    "problems": [
+      {
+        "label": "A",
+        "contestId": 1185,
+        "index": "A",
+        "name": "Ropewalkers",
+        "rating": 800,
+        "tags": [
+          "math"
+        ]
+      },
+      {
+        "label": "B",
+        "contestId": 1467,
+        "index": "A",
+        "name": "Wizard of Orz",
+        "rating": 900,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "math"
+        ]
+      },
+      {
+        "label": "C",
+        "contestId": 1676,
+        "index": "D",
+        "name": "X-Sum",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation"
+        ]
+      },
+      {
+        "label": "D",
+        "contestId": 2241,
+        "index": "B",
+        "name": "Good times Good times",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "dfs and similar",
+          "math"
+        ],
+        "repeatFrom": 4,
+        "repeatCount": 1
+      },
+      {
+        "label": "E",
+        "contestId": 1899,
+        "index": "B",
+        "name": "250 Thousand Tons of TNT",
+        "rating": 1100,
+        "tags": [
+          "brute force",
+          "implementation",
+          "number theory"
+        ],
+        "repeatFrom": 4,
+        "repeatCount": 1
+      },
+      {
+        "label": "F",
+        "contestId": 1362,
+        "index": "B",
+        "name": "Johnny and His Hobbies",
+        "rating": 1200,
+        "tags": [
+          "bitmasks",
+          "brute force"
+        ]
+      },
+      {
+        "label": "G",
+        "contestId": 2041,
+        "index": "A",
+        "name": "The Bento Box Adventure",
+        "rating": 1300,
+        "tags": [
+          "implementation",
+          "sortings"
+        ]
+      },
+      {
+        "label": "H",
+        "contestId": 2172,
+        "index": "M",
+        "name": "Maximum Distance To Port",
+        "rating": 1400,
+        "tags": [
+          "graphs",
+          "shortest paths"
+        ],
+        "repeatFrom": 1,
+        "repeatCount": 2
+      }
+    ],
+    "bonus": [
+      {
+        "label": "Bonus 1",
+        "problemJid": "JIDPROG3kmEh83Sqo6Xwd1NVIdZ",
+        "set": "OSN-P Informatika 2025",
+        "setSlug": "osnp-2025",
+        "alias": "A",
+        "name": "String Cantik OSN-P",
+        "url": "https://tlx.toki.id/problems/osnp-2025/A",
+        "repeatFrom": 1,
+        "repeatCount": 2
+      },
+      {
+        "label": "Bonus 2",
+        "problemJid": "JIDPROGGipu5T7UfS3LXVb27PKx",
+        "set": "OSN-P Informatika 2022 - Bagian B",
+        "setSlug": "osnp-2022",
+        "alias": "B2",
+        "name": "Mengangkut Bebek",
+        "url": "https://tlx.toki.id/problems/osnp-2022/B2"
+      }
+    ]
   }
 ]
