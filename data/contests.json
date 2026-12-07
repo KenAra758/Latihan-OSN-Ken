@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:22:32.545Z",
+  "updatedAt": "2026-12-07T03:41:39.734Z",
   "failed": [],
   "contests": [
     {
@@ -11,15 +11,6 @@
       "url": "https://codeforces.com/contest/2286",
       "register": null,
       "tier": "lanjut"
-    },
-    {
-      "platform": "TLX TOKI",
-      "name": "Arkavidia 11.0 Qualification Round Mirror (Unrated)",
-      "start": 1796540700,
-      "duration": 7200,
-      "url": "https://tlx.toki.id/contests/arkavidia-11-cp-penyisihan-mirror",
-      "register": null,
-      "tier": "cocok"
     },
     {
       "platform": "Codeforces",
@@ -59,6 +50,16 @@
       "url": "https://atcoder.jp/contests/abc488",
       "register": null,
       "tier": "cocok"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2296",
+      "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "start": 1797149100,
+      "duration": 18000,
+      "url": "https://codeforces.com/contests",
+      "register": "https://codeforces.com/contestRegistration/2296",
+      "tier": "lanjut"
     },
     {
       "platform": "AtCoder",
