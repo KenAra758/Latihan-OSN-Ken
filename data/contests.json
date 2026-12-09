@@ -1,35 +1,15 @@
 {
-  "updatedAt": "2026-12-08T07:48:14.536Z",
+  "updatedAt": "2026-12-09T06:55:46.258Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "Codeforces",
-      "id": "2286",
-      "name": "Kotlin Heroes: Practice 15",
-      "start": 1796135400,
-      "duration": 604800,
-      "url": "https://codeforces.com/contest/2286",
-      "register": null,
-      "tier": "lanjut"
-    },
     {
       "platform": "Codeforces",
       "id": "2291",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start": 1796727600,
       "duration": 1209600,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2291",
-      "tier": "lanjut"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2282",
-      "name": "Kotlin Heroes: Episode 15",
-      "start": 1796740500,
-      "duration": 9000,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2282",
+      "url": "https://codeforces.com/contest/2291",
+      "register": null,
       "tier": "lanjut"
     },
     {
