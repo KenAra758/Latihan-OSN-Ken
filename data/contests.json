@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:55:46.258Z",
+  "updatedAt": "2026-12-10T10:36:20.120Z",
   "failed": [],
   "contests": [
     {
@@ -78,6 +78,15 @@
       "url": "https://atcoder.jp/contests/abc489",
       "register": null,
       "tier": "cocok"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "AtCoder Heuristic Contest 076",
+      "start": 1798264800,
+      "duration": 14400,
+      "url": "https://atcoder.jp/contests/ahc076",
+      "register": null,
+      "tier": "lanjut"
     },
     {
       "platform": "AtCoder",
