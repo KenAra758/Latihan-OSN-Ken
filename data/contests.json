@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:36:20.120Z",
+  "updatedAt": "2026-12-11T11:40:05.506Z",
   "failed": [],
   "contests": [
     {
@@ -13,6 +13,15 @@
       "tier": "lanjut"
     },
     {
+      "platform": "AtCoder",
+      "name": "AtCoder Weekday Contest 0220 Beta",
+      "start": 1796986800,
+      "duration": 3600,
+      "url": "https://atcoder.jp/contests/awc0220",
+      "register": null,
+      "tier": "lanjut"
+    },
+    {
       "platform": "Codeforces",
       "id": "2295",
       "name": "Codeforces Round 1140 (Div. 3)",
@@ -21,6 +30,15 @@
       "url": "https://codeforces.com/contests",
       "register": "https://codeforces.com/contestRegistration/2295",
       "tier": "cocok"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
+      "start": 1797039000,
+      "duration": 21600,
+      "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
+      "register": null,
+      "tier": "lanjut"
     },
     {
       "platform": "AtCoder",
@@ -117,10 +135,28 @@
     },
     {
       "platform": "AtCoder",
+      "name": "ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
+      "start": 1799582400,
+      "duration": 7200,
+      "url": "https://atcoder.jp/contests/arc235",
+      "register": null,
+      "tier": "tantangan"
+    },
+    {
+      "platform": "AtCoder",
       "name": "AtCoder Grand Contest 082",
       "start": 1800187200,
       "duration": 10800,
       "url": "https://atcoder.jp/contests/agc082",
+      "register": null,
+      "tier": "lanjut"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "AtCoder Grand Contest 083",
+      "start": 1800792000,
+      "duration": 10800,
+      "url": "https://atcoder.jp/contests/agc083",
       "register": null,
       "tier": "lanjut"
     }
