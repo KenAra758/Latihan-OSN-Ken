@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:40:05.506Z",
+  "updatedAt": "2026-12-12T11:55:03.816Z",
   "failed": [],
   "contests": [
     {
@@ -9,34 +9,6 @@
       "start": 1796727600,
       "duration": 1209600,
       "url": "https://codeforces.com/contest/2291",
-      "register": null,
-      "tier": "lanjut"
-    },
-    {
-      "platform": "AtCoder",
-      "name": "AtCoder Weekday Contest 0220 Beta",
-      "start": 1796986800,
-      "duration": 3600,
-      "url": "https://atcoder.jp/contests/awc0220",
-      "register": null,
-      "tier": "lanjut"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2295",
-      "name": "Codeforces Round 1140 (Div. 3)",
-      "start": 1796999700,
-      "duration": 8100,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2295",
-      "tier": "cocok"
-    },
-    {
-      "platform": "AtCoder",
-      "name": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
-      "start": 1797039000,
-      "duration": 21600,
-      "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
       "register": null,
       "tier": "lanjut"
     },
