@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:55:03.816Z",
+  "updatedAt": "2026-12-13T09:43:48.790Z",
   "failed": [],
   "contests": [
     {
@@ -13,22 +13,13 @@
       "tier": "lanjut"
     },
     {
-      "platform": "AtCoder",
-      "name": "AtCoder Beginner Contest 488",
-      "start": 1797076800,
-      "duration": 6000,
-      "url": "https://atcoder.jp/contests/abc488",
-      "register": null,
-      "tier": "cocok"
-    },
-    {
       "platform": "Codeforces",
       "id": "2296",
       "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "start": 1797149100,
       "duration": 18000,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2296",
+      "url": "https://codeforces.com/contest/2296",
+      "register": null,
       "tier": "lanjut"
     },
     {
@@ -53,7 +44,7 @@
     {
       "platform": "Codeforces",
       "id": "2297",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1141 (Div. 2)",
       "start": 1797345300,
       "duration": 7200,
       "url": "https://codeforces.com/contests",
