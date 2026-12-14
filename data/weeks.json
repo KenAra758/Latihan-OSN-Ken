@@ -1154,5 +1154,138 @@
         "url": "https://tlx.toki.id/problems/osnp-2022/B2"
       }
     ]
+  },
+  {
+    "week": 10,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "deadline": 1797786000,
+    "level": {
+      "min": 800,
+      "max": 1400
+    },
+    "generatedAt": "2026-12-14T06:58:23.076Z",
+    "problems": [
+      {
+        "label": "A",
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "implementation",
+          "math"
+        ]
+      },
+      {
+        "label": "B",
+        "contestId": 1406,
+        "index": "A",
+        "name": "Subset Mex",
+        "rating": 900,
+        "tags": [
+          "greedy",
+          "implementation",
+          "math"
+        ],
+        "repeatFrom": 5,
+        "repeatCount": 1
+      },
+      {
+        "label": "C",
+        "contestId": 1257,
+        "index": "B",
+        "name": "Magic Stick",
+        "rating": 1000,
+        "tags": [
+          "math"
+        ]
+      },
+      {
+        "label": "D",
+        "contestId": 1365,
+        "index": "A",
+        "name": "Matrix Game",
+        "rating": 1100,
+        "tags": [
+          "games",
+          "greedy",
+          "implementation"
+        ],
+        "repeatFrom": 2,
+        "repeatCount": 2
+      },
+      {
+        "label": "E",
+        "contestId": 2064,
+        "index": "B",
+        "name": "Variety is Discouraged",
+        "rating": 1100,
+        "tags": [
+          "binary search",
+          "constructive algorithms",
+          "greedy",
+          "two pointers"
+        ]
+      },
+      {
+        "label": "F",
+        "contestId": 1559,
+        "index": "C",
+        "name": "Mocha and Hiking",
+        "rating": 1200,
+        "tags": [
+          "constructive algorithms",
+          "graphs"
+        ],
+        "repeatFrom": 2,
+        "repeatCount": 2
+      },
+      {
+        "label": "G",
+        "contestId": 1555,
+        "index": "B",
+        "name": "Two Tables",
+        "rating": 1300,
+        "tags": [
+          "brute force"
+        ]
+      },
+      {
+        "label": "H",
+        "contestId": 2158,
+        "index": "C",
+        "name": "Annoying Game",
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "games",
+          "greedy"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "label": "Bonus 1",
+        "problemJid": "JIDPROGyCOWcTmWjp1OzEMKDtXJ",
+        "set": "KSN-P Informatika 2021 - Bagian B",
+        "setSlug": "ksnp-2021",
+        "alias": "B1",
+        "name": "Buah",
+        "url": "https://tlx.toki.id/problems/ksnp-2021/B1",
+        "repeatFrom": 4,
+        "repeatCount": 1
+      },
+      {
+        "label": "Bonus 2",
+        "problemJid": "JIDPROG9v7fYf6FX5IUb0Xgktfw",
+        "set": "KSN-P Informatika 2021 - Bagian B",
+        "setSlug": "ksnp-2021",
+        "alias": "B2",
+        "name": "Kartu",
+        "url": "https://tlx.toki.id/problems/ksnp-2021/B2"
+      }
+    ]
   }
 ]
