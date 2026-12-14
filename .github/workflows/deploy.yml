@@ -26,8 +26,12 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v5
+      # Nama artifact memakai nomor percobaan, supaya "Re-run" tidak bentrok dengan upload percobaan sebelumnya.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+          name: github-pages-${{ github.run_attempt }}
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
