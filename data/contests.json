@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:55:19.026Z",
+  "updatedAt": "2026-12-17T02:39:16.274Z",
   "failed": [],
   "contests": [
     {
@@ -64,7 +64,7 @@
     {
       "platform": "Codeforces",
       "id": "2305",
-      "name": "Codeforces Round (Div. 3)",
+      "name": "Codeforces Round 1143 (Div. 3)",
       "start": 1798122900,
       "duration": 9000,
       "url": "https://codeforces.com/contests",
@@ -92,7 +92,7 @@
     {
       "platform": "Codeforces",
       "id": "2300",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1144 (Div. 2)",
       "start": 1798295700,
       "duration": 7200,
       "url": "https://codeforces.com/contests",
