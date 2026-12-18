@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:39:16.274Z",
+  "updatedAt": "2026-12-18T01:37:34.489Z",
   "failed": [],
   "contests": [
     {
@@ -126,6 +126,26 @@
       "url": "https://atcoder.jp/contests/abc491",
       "register": null,
       "tier": "cocok"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2306",
+      "name": "Hello 2027",
+      "start": 1799159700,
+      "duration": 10800,
+      "url": "https://codeforces.com/contests",
+      "register": "https://codeforces.com/contestRegistration/2306",
+      "tier": "lanjut"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2307",
+      "name": "Codeforces Round (Div. 2)",
+      "start": 1799332500,
+      "duration": 7200,
+      "url": "https://codeforces.com/contests",
+      "register": "https://codeforces.com/contestRegistration/2307",
+      "tier": "tantangan"
     },
     {
       "platform": "AtCoder",
