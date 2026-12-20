@@ -1,7 +1,7 @@
 {
   "tlx": {
     "username": "MarioKen",
-    "totalSubmissions": 421,
+    "totalSubmissions": 424,
     "problems": {
       "JIDPROGtooOPBIfpbKaePdFg9as": {
         "best": 30,
@@ -279,13 +279,13 @@
             "alias": "10",
             "name": "Struktur Data Non-Linear",
             "total": 4,
-            "solved": 0,
-            "attempted": 0,
-            "submissions": 0,
-            "firstAt": null,
-            "lastAt": null,
+            "solved": 2,
+            "attempted": 2,
+            "submissions": 3,
+            "firstAt": 1797756105,
+            "lastAt": 1797759989,
             "doneAt": null,
-            "activeDays": 0
+            "activeDays": 1
           },
           {
             "alias": "11",
@@ -334,7 +334,7 @@
     "contests": 3,
     "acCount": 90
   },
-  "updatedAt": "2026-11-29T23:01:37.792Z",
+  "updatedAt": "2026-12-20T14:31:53.729Z",
   "contestHistory": [
     {
       "platform": "AtCoder",
