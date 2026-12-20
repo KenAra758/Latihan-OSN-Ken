@@ -1287,5 +1287,137 @@
         "url": "https://tlx.toki.id/problems/ksnp-2021/B2"
       }
     ]
+  },
+  {
+    "week": 11,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "deadline": 1798390800,
+    "level": {
+      "min": 800,
+      "max": 1400
+    },
+    "generatedAt": "2026-12-20T20:29:58.536Z",
+    "problems": [
+      {
+        "label": "A",
+        "contestId": 1950,
+        "index": "A",
+        "name": "Stair, Peak, or Neither?",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ]
+      },
+      {
+        "label": "B",
+        "contestId": 1555,
+        "index": "A",
+        "name": "PizzaForces",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "math"
+        ]
+      },
+      {
+        "label": "C",
+        "contestId": 1906,
+        "index": "A",
+        "name": "Easy As ABC",
+        "rating": 1000,
+        "tags": [
+          "brute force"
+        ],
+        "repeatFrom": 5,
+        "repeatCount": 1
+      },
+      {
+        "label": "D",
+        "contestId": 2244,
+        "index": "C",
+        "name": "Stepan and Permutation",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "dfs and similar",
+          "dsu",
+          "greedy",
+          "math",
+          "number theory",
+          "sortings"
+        ]
+      },
+      {
+        "label": "E",
+        "contestId": 1997,
+        "index": "B",
+        "name": "Make Three Regions",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "two pointers"
+        ]
+      },
+      {
+        "label": "F",
+        "contestId": 1200,
+        "index": "B",
+        "name": "Block Adventure",
+        "rating": 1200,
+        "tags": [
+          "dp",
+          "greedy"
+        ]
+      },
+      {
+        "label": "G",
+        "contestId": 1225,
+        "index": "B2",
+        "name": "TV Subscriptions (Hard Version)",
+        "rating": 1300,
+        "tags": [
+          "implementation",
+          "two pointers"
+        ],
+        "repeatFrom": 5,
+        "repeatCount": 1
+      },
+      {
+        "label": "H",
+        "contestId": 1606,
+        "index": "C",
+        "name": "Banknotes",
+        "rating": 1400,
+        "tags": [
+          "greedy",
+          "number theory"
+        ],
+        "repeatFrom": 5,
+        "repeatCount": 1
+      }
+    ],
+    "bonus": [
+      {
+        "label": "Bonus 1",
+        "problemJid": "JIDPROGCjhRHGJZ8vdNZXqvK5dQ",
+        "set": "OSN-P Informatika 2024",
+        "setSlug": "osnp-2024",
+        "alias": "A",
+        "name": "String Cantik OSN",
+        "url": "https://tlx.toki.id/problems/osnp-2024/A",
+        "repeatFrom": 2,
+        "repeatCount": 2
+      },
+      {
+        "label": "Bonus 2",
+        "problemJid": "JIDPROGVpW1oxSitAwFQrdeqvG1",
+        "set": "KSN-P Informatika 2020 - Bagian B",
+        "setSlug": "ksnp-2020",
+        "alias": "B2",
+        "name": "Lampu Hias Warna-Warni",
+        "url": "https://tlx.toki.id/problems/ksnp-2020/B2"
+      }
+    ]
   }
 ]
