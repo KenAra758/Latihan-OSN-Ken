@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:16:10.825Z",
+  "updatedAt": "2026-12-21T01:26:30.740Z",
   "failed": [],
   "contests": [
     {
@@ -11,25 +11,6 @@
       "url": "https://codeforces.com/contest/2291",
       "register": null,
       "tier": "lanjut"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2299",
-      "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-      "start": 1797757500,
-      "duration": 18000,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2299",
-      "tier": "lanjut"
-    },
-    {
-      "platform": "AtCoder",
-      "name": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
-      "start": 1797768000,
-      "duration": 6000,
-      "url": "https://atcoder.jp/contests/abc489",
-      "register": null,
-      "tier": "cocok"
     },
     {
       "platform": "Codeforces",
