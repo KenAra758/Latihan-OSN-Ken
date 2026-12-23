@@ -1,47 +1,7 @@
 {
-  "updatedAt": "2026-12-22T03:26:21.436Z",
+  "updatedAt": "2026-12-23T02:41:36.693Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "Codeforces",
-      "id": "2291",
-      "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-      "start": 1796727600,
-      "duration": 1209600,
-      "url": "https://codeforces.com/contest/2291",
-      "register": null,
-      "tier": "lanjut"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2302",
-      "name": "Codeforces Round 1142 (Div. 1)",
-      "start": 1797950100,
-      "duration": 10800,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2302",
-      "tier": "lanjut"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2303",
-      "name": "Codeforces Round 1142 (Div. 2)",
-      "start": 1797950100,
-      "duration": 10800,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2303",
-      "tier": "tantangan"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2304",
-      "name": "Codeforces Round 1142 (Div. 3)",
-      "start": 1797950100,
-      "duration": 10800,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2304",
-      "tier": "cocok"
-    },
     {
       "platform": "Codeforces",
       "id": "2305",
