@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:41:36.693Z",
+  "updatedAt": "2026-12-24T02:50:54.161Z",
   "failed": [],
   "contests": [
     {
@@ -105,6 +105,15 @@
       "url": "https://atcoder.jp/contests/arc235",
       "register": null,
       "tier": "tantangan"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "AAL Contest 002: Interactive 24",
+      "start": 1799640000,
+      "duration": 21600,
+      "url": "https://atcoder.jp/contests/aalc002",
+      "register": null,
+      "tier": "lanjut"
     },
     {
       "platform": "AtCoder",
