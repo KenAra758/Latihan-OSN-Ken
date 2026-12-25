@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-24T02:50:54.161Z",
+  "updatedAt": "2026-12-25T02:41:30.889Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "Codeforces",
-      "id": "2305",
-      "name": "Codeforces Round 1143 (Div. 3)",
-      "start": 1798122900,
-      "duration": 9000,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2305",
-      "tier": "cocok"
-    },
     {
       "platform": "AtCoder",
       "name": "AtCoder Heuristic Contest 076",
