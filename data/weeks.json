@@ -1419,5 +1419,142 @@
         "url": "https://tlx.toki.id/problems/ksnp-2020/B2"
       }
     ]
+  },
+  {
+    "week": 12,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "deadline": 1798995600,
+    "level": {
+      "min": 800,
+      "max": 1400
+    },
+    "generatedAt": "2026-12-27T21:18:34.558Z",
+    "problems": [
+      {
+        "label": "A",
+        "contestId": 1922,
+        "index": "A",
+        "name": "Tricky Template",
+        "rating": 800,
+        "tags": [
+          "constructive algorithms",
+          "implementation",
+          "strings"
+        ]
+      },
+      {
+        "label": "B",
+        "contestId": 1828,
+        "index": "B",
+        "name": "Permutation Swap",
+        "rating": 900,
+        "tags": [
+          "math",
+          "number theory"
+        ],
+        "repeatFrom": 6,
+        "repeatCount": 1
+      },
+      {
+        "label": "C",
+        "contestId": 1550,
+        "index": "B",
+        "name": "Maximum Cost Deletion",
+        "rating": 1000,
+        "tags": [
+          "greedy",
+          "math"
+        ]
+      },
+      {
+        "label": "D",
+        "contestId": 1807,
+        "index": "G1",
+        "name": "Subsequence Addition (Easy Version)",
+        "rating": 1100,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dp",
+          "greedy",
+          "implementation",
+          "sortings"
+        ],
+        "repeatFrom": 6,
+        "repeatCount": 1
+      },
+      {
+        "label": "E",
+        "contestId": 1263,
+        "index": "A",
+        "name": "Sweet Problem",
+        "rating": 1100,
+        "tags": [
+          "math"
+        ]
+      },
+      {
+        "label": "F",
+        "contestId": 1979,
+        "index": "C",
+        "name": "Earning on Bets",
+        "rating": 1200,
+        "tags": [
+          "binary search",
+          "combinatorics",
+          "constructive algorithms",
+          "number theory"
+        ]
+      },
+      {
+        "label": "G",
+        "contestId": 1726,
+        "index": "C",
+        "name": "Jatayu's Balanced Bracket Sequence",
+        "rating": 1300,
+        "tags": [
+          "data structures",
+          "dsu",
+          "graphs",
+          "greedy"
+        ]
+      },
+      {
+        "label": "H",
+        "contestId": 1974,
+        "index": "C",
+        "name": "Beautiful Triple Pairs",
+        "rating": 1400,
+        "tags": [
+          "combinatorics",
+          "data structures"
+        ],
+        "repeatFrom": 2,
+        "repeatCount": 2
+      }
+    ],
+    "bonus": [
+      {
+        "label": "Bonus 1",
+        "problemJid": "JIDPROGFJQradz8u57kUZrw4wf2",
+        "set": "OSN-P Informatika 2026",
+        "setSlug": "osnp-2026",
+        "alias": "B",
+        "name": "Lagi-Lagi Berbagi Candil",
+        "url": "https://tlx.toki.id/problems/osnp-2026/B",
+        "repeatFrom": 5,
+        "repeatCount": 1
+      },
+      {
+        "label": "Bonus 2",
+        "problemJid": "JIDPROGAFqgXDYVNfPyGPItyp1i",
+        "set": "OSN-P Informatika 2026",
+        "setSlug": "osnp-2026",
+        "alias": "C",
+        "name": "Kali Pembagi",
+        "url": "https://tlx.toki.id/problems/osnp-2026/C"
+      }
+    ]
   }
 ]
