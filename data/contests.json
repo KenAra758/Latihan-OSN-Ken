@@ -1,35 +1,7 @@
 {
-  "updatedAt": "2026-12-26T02:29:35.960Z",
+  "updatedAt": "2026-12-27T01:45:47.669Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "AtCoder",
-      "name": "AtCoder Heuristic Contest 076",
-      "start": 1798264800,
-      "duration": 14400,
-      "url": "https://atcoder.jp/contests/ahc076",
-      "register": null,
-      "tier": "lanjut"
-    },
-    {
-      "platform": "AtCoder",
-      "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
-      "start": 1798286400,
-      "duration": 6000,
-      "url": "https://atcoder.jp/contests/abc490",
-      "register": null,
-      "tier": "cocok"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2300",
-      "name": "Codeforces Round 1144 (Div. 2)",
-      "start": 1798295700,
-      "duration": 7200,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2300",
-      "tier": "tantangan"
-    },
     {
       "platform": "AtCoder",
       "name": "AtCoder Grand Contest 081",
