@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-12-27T01:45:47.669Z",
+  "updatedAt": "2026-12-28T02:16:21.542Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "AtCoder",
-      "name": "AtCoder Grand Contest 081",
-      "start": 1798372800,
-      "duration": 10800,
-      "url": "https://atcoder.jp/contests/agc081",
-      "register": null,
-      "tier": "lanjut"
-    },
     {
       "platform": "Codeforces",
       "id": "2301",
@@ -49,6 +40,15 @@
       "url": "https://codeforces.com/contests",
       "register": "https://codeforces.com/contestRegistration/2307",
       "tier": "tantangan"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "AtCoder Heuristic Contest 077",
+      "start": 1799474400,
+      "duration": 14400,
+      "url": "https://atcoder.jp/contests/ahc077",
+      "register": null,
+      "tier": "lanjut"
     },
     {
       "platform": "AtCoder",
