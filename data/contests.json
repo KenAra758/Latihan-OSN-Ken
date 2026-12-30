@@ -1,17 +1,7 @@
 {
-  "updatedAt": "2026-12-29T04:19:19.573Z",
+  "updatedAt": "2026-12-30T02:53:10.820Z",
   "failed": [],
   "contests": [
-    {
-      "platform": "Codeforces",
-      "id": "2301",
-      "name": "Good Bye 2026",
-      "start": 1798554900,
-      "duration": 10800,
-      "url": "https://codeforces.com/contests",
-      "register": "https://codeforces.com/contestRegistration/2301",
-      "tier": "lanjut"
-    },
     {
       "platform": "AtCoder",
       "name": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
@@ -34,7 +24,7 @@
     {
       "platform": "Codeforces",
       "id": "2307",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1145 (Div. 2)",
       "start": 1799332500,
       "duration": 7200,
       "url": "https://codeforces.com/contests",
@@ -76,6 +66,16 @@
       "url": "https://atcoder.jp/contests/aalc002",
       "register": null,
       "tier": "lanjut"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2308",
+      "name": "Educational Codeforces Round 198 (Rated for Div. 2)",
+      "start": 1799764500,
+      "duration": 7200,
+      "url": "https://codeforces.com/contests",
+      "register": "https://codeforces.com/contestRegistration/2308",
+      "tier": "cocok"
     },
     {
       "platform": "AtCoder",
