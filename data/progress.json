@@ -332,9 +332,9 @@
     "rating": 6,
     "ratedContests": 1,
     "contests": 3,
-    "acCount": 90
+    "acCount": null
   },
-  "updatedAt": "2026-12-20T14:31:53.729Z",
+  "updatedAt": "2027-01-02T13:44:15.347Z",
   "contestHistory": [
     {
       "platform": "AtCoder",
